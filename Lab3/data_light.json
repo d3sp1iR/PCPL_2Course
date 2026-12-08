@@ -1,0 +1,7 @@
+[
+  {"name": "Программист C#", "salary": {"from": 80000, "to": 150000}, "currency": "RUR"},
+  {"name": "Программист Python", "salary": {"from": 100000, "to": 180000}, "currency": "RUR"},
+  {"name": "Дизайнер", "salary": {"from": 60000, "to": 120000}, "currency": "RUR"},
+  {"name": "программист Java", "salary": {"from": 90000, "to": 170000}, "currency": "RUR"},
+  {"name": "Аналитик", "salary": {"from": 70000, "to": 130000}, "currency": "RUR"}
+]
